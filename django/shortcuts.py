@@ -192,3 +192,10 @@ def resolve_url(to, *args, **kwargs):
 
     # Finally, fall back and assume it's a URL
     return to
+
+
+def make_toast() -> str:
+    """
+    Returns a string "toast"
+    """
+    return "toast"
